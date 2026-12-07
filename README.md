@@ -70,4 +70,4 @@ This repository documents an academic simulation project, not a hardware-validat
 
 ## Authors
 
-Group project by Francesco Leopizzi, Antonio Marinelli and Mauro Barile. Individual contributions are not separately documented. The motor dataset and processed maps are included with publication permission confirmed by the contributor. The original third-party MOSFET module datasheet is not redistributed.
+Group project by Francesco Leopizzi, Antonio Marinelli and Mauro Barile. 
